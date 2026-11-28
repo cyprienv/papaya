@@ -19,30 +19,31 @@ LAYOUT: bandeau titre, trois cartes de même taille, pied de page discret ; empi
 :root{color-scheme:dark;--bg:#0a0a0a;--blue:#0a4bff;--lime:#e3ff0a;--purple:#5a0aa0;--paper:#efefef;--ink:#0a0a0a;
 --cond:"Big Shoulders Display","Oswald","Arial Narrow",sans-serif;--ital:"Archivo","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0;margin:0}
-body{background:var(--bg);color:var(--paper);font:16px/1.45 var(--ital);overflow-x:clip;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:clamp(16px,4vw,56px) max(4vw,12px)}
-.wrap{width:100%;max-width:1120px}
+html,body{height:100%}
+body{background:var(--bg);color:var(--paper);font:16px/1.45 var(--ital);overflow:auto;height:100vh;height:100dvh;display:flex;justify-content:center;padding:clamp(12px,3vh,40px) max(3vw,12px)}
+.wrap{width:100%;max-width:1280px;height:100%;display:flex;flex-direction:column;gap:clamp(10px,2vh,20px)}
 
 /* bandeau */
-header{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);margin-bottom:clamp(14px,2vw,22px)}
-.logo{background:var(--lime);padding:clamp(18px,3vw,34px) clamp(18px,3vw,36px);display:flex;align-items:center}
-.logo h1{font:italic 900 clamp(46px,8vw,96px)/1 var(--ital);color:var(--blue);letter-spacing:-.02em}
+header{flex:none;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.logo{background:var(--lime);padding:clamp(12px,2.6vh,30px) clamp(18px,3vw,36px);display:flex;align-items:center}
+.logo h1{font:italic 900 clamp(40px,min(7vw,9vh),96px)/1 var(--ital);color:var(--blue);letter-spacing:-.02em}
 .logo h1 span{font-weight:500}
 .intro{background:var(--paper);color:var(--purple);padding:clamp(16px,2.4vw,28px);display:flex;flex-direction:column;justify-content:center;gap:12px}
-.intro p{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.6vw,44px);line-height:.95}
+.intro p{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(24px,min(3.2vw,4.4vh),44px);line-height:.95}
 .dots{display:flex;gap:8px}.dots i{width:14px;aspect-ratio:1;border-radius:50%;background:var(--blue)}
 
 /* cartes */
-.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
-.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .25s ease}
-.card:hover{transform:translateY(-6px)}
+.games{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:clamp(10px,1.6vw,22px)}
+.card{min-height:0;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .25s ease}
+.card:hover{transform:translateY(-4px)}
 .card:focus-visible{outline:4px solid var(--paper);outline-offset:4px}
-.pic{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:12%}
-.pic svg{width:100%;height:100%}
-.body{flex:1;display:flex;flex-direction:column;gap:14px;padding:clamp(18px,2.2vw,26px)}
-.card h2{font-family:var(--cond);font-weight:900;text-transform:uppercase;font-size:clamp(44px,5vw,64px);line-height:.88;letter-spacing:-.005em}
+.pic{flex:1 1 0;min-height:60px;display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vh,36px)}
+.pic svg{width:100%;height:100%;max-height:220px}
+.body{flex:none;display:flex;flex-direction:column;gap:clamp(8px,1.4vh,14px);padding:clamp(14px,2.2vh,26px) clamp(16px,2vw,26px)}
+.card h2{font-family:var(--cond);font-weight:900;text-transform:uppercase;font-size:clamp(36px,min(4.6vw,6.6vh),68px);line-height:.88;letter-spacing:-.005em}
 .card p{font-size:16px;line-height:1.45;max-width:34ch}
 .meta{font:italic 500 13px/1.3 var(--ital);opacity:.85}
-.play{margin-top:auto;display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:8px 18px;font-family:var(--cond);font-weight:900;font-size:26px;text-transform:uppercase}
+.play{margin-top:4px;display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:6px 18px;font-family:var(--cond);font-weight:900;font-size:26px;text-transform:uppercase}
 .play svg{width:44px;height:auto;transition:transform .25s}
 .card:hover .play svg,.card:focus-visible .play svg{transform:translateX(8px)}
 
@@ -51,12 +52,30 @@ header{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);margin-bot
 .c3 .pic{background:var(--lime)}.c3 .body{background:#cfe800;color:var(--ink)}.c3 .play{background:var(--purple);color:var(--paper)}
 .c3 .body h2{color:var(--purple)}
 
-footer{margin-top:clamp(14px,2vw,22px);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:var(--ink);border-top:2px solid #222;padding-top:16px;font:italic 500 13px/1.4 var(--ital);color:#9a9a9a}
+footer{flex:none;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font:italic 500 13px/1.4 var(--ital);color:#9a9a9a}
 footer a{color:var(--lime)}
 .bolts{display:flex;gap:6px}.bolts svg{width:16px;height:auto}
 
-@media(max-width:860px){.games{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.pic{aspect-ratio:auto;padding:14%}}
-@media(max-width:560px){header{grid-template-columns:minmax(0,1fr)}.card{display:flex}.pic{aspect-ratio:16/9;padding:8% 22%}}
+/* écrans peu hauts : on allège pour que tout tienne */
+@media(max-height:760px){.meta{display:none}}
+@media(max-height:600px){.card p{display:none}.bolts{display:none}}
+
+/* tablette / téléphone : trois bandes horizontales qui se partagent la hauteur */
+@media(max-width:860px){
+ .games{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(3,minmax(0,1fr))}
+ .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+ .pic{padding:clamp(10px,2vh,24px)}
+ .body{justify-content:center;overflow:hidden}
+ .meta{display:none}
+}
+@media(max-width:560px){
+ header{grid-template-columns:minmax(0,1fr)}.intro{display:none}
+ .card{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+ .card p{display:none}
+ .card h2{font-size:clamp(30px,9vw,44px)}
+ .play{font-size:20px;min-height:44px;padding:4px 12px}.play svg{width:32px}
+ footer{justify-content:center}footer>span:first-child,.bolts{display:none}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>

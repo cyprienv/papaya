@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>cyp.jeu</title>
-<meta name="theme-color" content="#0a0a0a">
+<title>Papaya</title>
+<meta name="theme-color" content="#2b2031">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;1,500;1,900&family=Big+Shoulders+Display:wght@800;900&display=swap" rel="stylesheet">
@@ -13,10 +13,10 @@
 VOICE: affiche de soirée, mais lisible : les jeux d'abord
 IDEA: trois cartes de jeu identiques, posées côte à côte comme trois affiches
 PICTURE: chaque carte porte un picto maison en aplat (bulle, nuancier, loupe)
-COLOUR and TYPE: bleu électrique, violet, citron, blanc cassé sur noir ; Big Shoulders condensée + Archivo italique
+COLOUR and TYPE: palette papaya — jaune, orange, rouge-orangé, lavande, prune ; Big Shoulders condensée + Archivo italique
 LAYOUT: bandeau titre, trois cartes de même taille, pied de page discret ; empilées en mobile
 */
-:root{color-scheme:dark;--bg:#0a0a0a;--blue:#0a4bff;--lime:#e3ff0a;--purple:#5a0aa0;--paper:#efefef;--ink:#0a0a0a;
+:root{color-scheme:dark;--bg:#2b2031;--yellow:#F2C230;--orange:#F2921D;--red:#F24F13;--lav:#8082A6;--plum:#46334F;--paper:#fbf1e3;
 --cond:"Big Shoulders Display","Oswald","Arial Narrow",sans-serif;--ital:"Archivo","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0;margin:0}
 html,body{height:100%}
@@ -25,12 +25,12 @@ body{background:var(--bg);color:var(--paper);font:16px/1.45 var(--ital);overflow
 
 /* bandeau */
 header{flex:none;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
-.logo{background:var(--lime);padding:clamp(12px,2.6vh,30px) clamp(18px,3vw,36px);display:flex;align-items:center}
-.logo h1{font:italic 900 clamp(40px,min(7vw,9vh),96px)/1 var(--ital);color:var(--blue);letter-spacing:-.02em}
+.logo{background:var(--yellow);padding:clamp(12px,2.6vh,30px) clamp(18px,3vw,36px);display:flex;align-items:center}
+.logo h1{font:italic 900 clamp(40px,min(7vw,9vh),96px)/1 var(--ital);color:var(--red);letter-spacing:-.02em}
 .logo h1 span{font-weight:500}
-.intro{background:var(--paper);color:var(--purple);padding:clamp(16px,2.4vw,28px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.intro{background:var(--lav);color:var(--plum);padding:clamp(16px,2.4vw,28px);display:flex;flex-direction:column;justify-content:center;gap:12px}
 .intro p{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(24px,min(3.2vw,4.4vh),44px);line-height:.95}
-.dots{display:flex;gap:8px}.dots i{width:14px;aspect-ratio:1;border-radius:50%;background:var(--blue)}
+.dots{display:flex;gap:8px}.dots i{width:14px;aspect-ratio:1;border-radius:50%;background:var(--orange)}
 
 /* cartes */
 .games{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:clamp(10px,1.6vw,22px)}
@@ -47,13 +47,12 @@ header{flex:none;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
 .play svg{width:44px;height:auto;transition:transform .25s}
 .card:hover .play svg,.card:focus-visible .play svg{transform:translateX(8px)}
 
-.c1 .pic{background:var(--blue)}.c1 .body{background:#0839c4}.c1 .play{background:var(--lime);color:var(--blue)}
-.c2 .pic{background:var(--purple)}.c2 .body{background:#470880}.c2 .play{background:var(--paper);color:var(--purple)}
-.c3 .pic{background:var(--lime)}.c3 .body{background:#cfe800;color:var(--ink)}.c3 .play{background:var(--purple);color:var(--paper)}
-.c3 .body h2{color:var(--purple)}
+.c1 .pic{background:var(--red)}.c1 .body{background:#d9430c;color:var(--paper)}.c1 .play{background:var(--yellow);color:var(--plum)}
+.c2 .pic{background:var(--lav)}.c2 .body{background:#6e7096;color:var(--paper)}.c2 .play{background:var(--plum);color:var(--yellow)}
+.c3 .pic{background:var(--orange)}.c3 .body{background:#e0820f;color:var(--plum)}.c3 .play{background:var(--plum);color:var(--orange)}
 
-footer{flex:none;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font:italic 500 13px/1.4 var(--ital);color:#9a9a9a}
-footer a{color:var(--lime)}
+footer{flex:none;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font:italic 500 13px/1.4 var(--ital);color:#b3a9bd}
+footer a{color:var(--yellow)}
 .bolts{display:flex;gap:6px}.bolts svg{width:16px;height:auto}
 
 /* écrans peu hauts : on allège pour que tout tienne */
@@ -82,7 +81,7 @@ footer a{color:var(--lime)}
 <body>
 <div class="wrap">
   <header>
-    <div class="logo"><h1>CYP<span>.JEU</span></h1></div>
+    <div class="logo"><h1>PAPAYA</h1></div>
     <div class="intro">
       <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
       <p>3 jeux de soirée. Un écran, vos téléphones.</p>
@@ -92,8 +91,8 @@ footer a{color:var(--lime)}
   <main class="games">
     <a class="card c1" href="https://cyprienv.github.io/Use-tes-mots/">
       <div class="pic" aria-hidden="true">
-        <svg viewBox="0 0 160 120"><path d="M10 10h110v62H62l-26 24V72H10z" fill="#efefef"/><path d="M78 40h72v50h-14v20l-20-20H78z" fill="#e3ff0a"/>
-          <g fill="#0a4bff"><circle cx="36" cy="41" r="6"/><circle cx="56" cy="41" r="6"/><circle cx="76" cy="41" r="6"/></g></svg>
+        <svg viewBox="0 0 160 120"><path d="M10 10h110v62H62l-26 24V72H10z" fill="#fbf1e3"/><path d="M78 40h72v50h-14v20l-20-20H78z" fill="#F2C230"/>
+          <g fill="#F24F13"><circle cx="36" cy="41" r="6"/><circle cx="56" cy="41" r="6"/><circle cx="76" cy="41" r="6"/></g></svg>
       </div>
       <div class="body">
         <h2>Use tes<br>mots</h2>
@@ -105,8 +104,8 @@ footer a{color:var(--lime)}
 
     <a class="card c2" href="https://cyprienv.github.io/Nuance/">
       <div class="pic" aria-hidden="true">
-        <svg viewBox="0 0 160 120"><rect x="8" y="18" width="40" height="84" fill="#0a4bff"/><rect x="60" y="18" width="40" height="84" fill="#e3ff0a"/><rect x="112" y="18" width="40" height="84" fill="#efefef"/>
-          <circle cx="80" cy="60" r="20" fill="none" stroke="#5a0aa0" stroke-width="7"/></svg>
+        <svg viewBox="0 0 160 120"><rect x="8" y="18" width="40" height="84" fill="#F2C230"/><rect x="60" y="18" width="40" height="84" fill="#F2921D"/><rect x="112" y="18" width="40" height="84" fill="#F24F13"/>
+          <circle cx="80" cy="60" r="20" fill="none" stroke="#46334F" stroke-width="7"/></svg>
       </div>
       <div class="body">
         <h2>Nuance</h2>
@@ -118,8 +117,8 @@ footer a{color:var(--lime)}
 
     <a class="card c3" href="https://cyprienv.github.io/cherche-tu-trouve/">
       <div class="pic" aria-hidden="true">
-        <svg viewBox="0 0 160 120"><circle cx="68" cy="52" r="36" fill="#5a0aa0"/><circle cx="68" cy="52" r="22" fill="#e3ff0a"/>
-          <path d="M92 80l14-14 40 40-14 14z" fill="#0a4bff"/><circle cx="60" cy="44" r="6" fill="#efefef"/></svg>
+        <svg viewBox="0 0 160 120"><circle cx="68" cy="52" r="36" fill="#46334F"/><circle cx="68" cy="52" r="22" fill="#F2C230"/>
+          <path d="M92 80l14-14 40 40-14 14z" fill="#F24F13"/><circle cx="60" cy="44" r="6" fill="#fbf1e3"/></svg>
       </div>
       <div class="body">
         <h2>Cherche<br>tu trouve</h2>
@@ -131,8 +130,8 @@ footer a{color:var(--lime)}
   </main>
 
   <footer>
-    <span>cyp.jeu — des jeux de soirée par Cyprien Vincent</span>
-    <span class="bolts" aria-hidden="true"><svg viewBox="0 0 30 50"><path d="M18 0 2 28h11L8 50 28 18H16z" fill="#e3ff0a"/></svg><svg viewBox="0 0 30 50"><path d="M18 0 2 28h11L8 50 28 18H16z" fill="#e3ff0a"/></svg><svg viewBox="0 0 30 50"><path d="M18 0 2 28h11L8 50 28 18H16z" fill="#e3ff0a"/></svg></span>
+    <span>Papaya — des jeux de soirée par Cyprien Vincent</span>
+    <span class="bolts" aria-hidden="true"><svg viewBox="0 0 30 50"><path d="M18 0 2 28h11L8 50 28 18H16z" fill="#F2921D"/></svg><svg viewBox="0 0 30 50"><path d="M18 0 2 28h11L8 50 28 18H16z" fill="#F2921D"/></svg><svg viewBox="0 0 30 50"><path d="M18 0 2 28h11L8 50 28 18H16z" fill="#F2921D"/></svg></span>
     <a href="https://cyprienvincent.fr">cyprienvincent.fr</a>
   </footer>
 </div>
